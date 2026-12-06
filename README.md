@@ -1,4 +1,4 @@
-# Radiation Fault Tolerant ECC Memory Controller
+# Fault-Tolerant Memory Controller Using SECDED Error Correction
 This project is a SystemVerilog memory controller that uses SECDED(13,8) error correction to protect stored data from bit flips. Normal 8 bit data is encoded into a 13 bit codeword before being stored in memory. On reads, the codeword is decoded so the controller can correct single bit errors and detect double bit errors.
 
 The project started with a SECDED encoder and decoder, then expanded into an ECC protected memory, fault injection, and a background scrubber. The scrubber scans memory, repairs correctable stored faults, and reports uncorrectable faults.

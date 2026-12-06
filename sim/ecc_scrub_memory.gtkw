@@ -1,0 +1,77 @@
+[*]
+[*] GTKWave Analyzer v3.3.116 (w)1999-2023 BSI
+[*] Mon Jun  1 20:45:58 2026
+[*]
+[dumpfile] "/home/barkwy19/EE_projects/radiation_fault_tolerant_memory_controller/sim/ecc_scrub_memory.vcd"
+[dumpfile_mtime] "Mon Jun  1 20:01:19 2026"
+[dumpfile_size] 23629
+[savefile] "/home/barkwy19/EE_projects/radiation_fault_tolerant_memory_controller/sim/ecc_scrub_memory.gtkw"
+[timestart] 0
+[size] 1920 1093
+[pos] -27 -24
+*-19.400000 2740700 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+[treeopen] tb_ecc_scrub_memory.
+[treeopen] tb_ecc_scrub_memory.dut.
+[sst_width] 297
+[signals_width] 285
+[sst_expanded] 1
+[sst_vpaned_height] 328
+@22
+tb_ecc_scrub_memory.addr[3:0]
+@28
+tb_ecc_scrub_memory.clk
+tb_ecc_scrub_memory.reset
+tb_ecc_scrub_memory.write_en
+tb_ecc_scrub_memory.read_en
+@22
+tb_ecc_scrub_memory.addr[3:0]
+tb_ecc_scrub_memory.write_data[7:0]
+tb_ecc_scrub_memory.read_data[7:0]
+@28
+tb_ecc_scrub_memory.single_error
+tb_ecc_scrub_memory.double_error
+tb_ecc_scrub_memory.user_stall
+tb_ecc_scrub_memory.inject_single_fault
+tb_ecc_scrub_memory.inject_double_fault
+@22
+tb_ecc_scrub_memory.fault_addr[3:0]
+tb_ecc_scrub_memory.fault_bit_1[3:0]
+tb_ecc_scrub_memory.fault_bit_2[3:0]
+@28
+tb_ecc_scrub_memory.scrub_active
+tb_ecc_scrub_memory.scrub_done
+tb_ecc_scrub_memory.uncorrectable_error_seen
+@22
+tb_ecc_scrub_memory.last_uncorrectable_addr[3:0]
+@28
+tb_ecc_scrub_memory.dut.scrubber.scrub_state[2:0]
+@22
+tb_ecc_scrub_memory.dut.scrubber.scrub_timer[3:0]
+@28
+tb_ecc_scrub_memory.dut.scrubber.starve_timer[2:0]
+tb_ecc_scrub_memory.dut.scrubber.scrub_pending
+tb_ecc_scrub_memory.dut.scrub_read_req
+tb_ecc_scrub_memory.dut.scrub_writeback_req
+@22
+tb_ecc_scrub_memory.dut.scrub_addr[3:0]
+@28
+tb_ecc_scrub_memory.dut.scrub_service
+tb_ecc_scrub_memory.dut.user_write_accepted
+tb_ecc_scrub_memory.dut.user_read_accepted
+tb_ecc_scrub_memory.dut.user_read_pending
+@22
+tb_ecc_scrub_memory.dut.encoder_data_in[7:0]
+tb_ecc_scrub_memory.dut.encoded_codeword[12:0]
+tb_ecc_scrub_memory.dut.decoder_codeword_in[12:0]
+tb_ecc_scrub_memory.dut.decoded_data[7:0]
+@28
+tb_ecc_scrub_memory.dut.decoded_single_error
+tb_ecc_scrub_memory.dut.decoded_double_error
+@22
+tb_ecc_scrub_memory.dut.decoded_syndrome[3:0]
+tb_ecc_scrub_memory.dut.scrub_codeword[12:0]
+tb_ecc_scrub_memory.dut.fault_source_codeword[12:0]
+tb_ecc_scrub_memory.dut.faulted_codeword[12:0]
+tb_ecc_scrub_memory.dut.user_stored_codeword[12:0]
+[pattern_trace] 1
+[pattern_trace] 0
